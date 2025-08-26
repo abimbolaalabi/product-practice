@@ -1,0 +1,22 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.categoryWrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.categoryWrapper button{
+  padding: 10px 24px;
+  background-color: green;
+}
+.productWrapper{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+  gap: 20px; 
+}
